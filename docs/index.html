@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="images/icon.svg">
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")}catch(e){}</script>
 <title>tetron-browser: the web in your terminal</title>
 <meta name="description" content="A Chromium based web browser for the terminal: JavaScript, logins, images and video drawn as truecolor blocks, with mouse, tabs and bookmarks. Works over ssh and on a bare Linux console.">
 <style>
